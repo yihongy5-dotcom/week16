@@ -1,0 +1,43 @@
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.banner {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+section {
+    background: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px 10px 0 0;
+    padding: 10px 20px;
+    background-color: #4a90e2;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background-color: #357abd;
+}
+
